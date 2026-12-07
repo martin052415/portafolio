@@ -1,0 +1,16 @@
+PORTAFOLIO PERSONAL - MARTIN BENAVIDES JUEZ
+
+Para abrir el portafolio:
+1. Descomprime el archivo ZIP completo.
+2. Abre la carpeta Portafolio_Martin_Final.
+3. Abre index.html con Google Chrome o cualquier navegador.
+
+El archivo index.html debe permanecer junto a la carpeta assets.
+El menú permite navegar por Inicio, Sobre mí, Mis proyectos, Habilidades y Contacto.
+Los proyectos se pueden pulsar para ver sus descripciones.
+
+Contacto:
+Correo: benavidesjuezm@gmail.com
+Teléfono: 3237300452
+LinkedIn: https://www.linkedin.com/in/martin-benavides-juez-448305416
+GitHub: https://github.com/martin052415
